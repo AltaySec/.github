@@ -1,0 +1,43 @@
+<div align="center">
+
+# AltaySec
+
+**Türkçe-öncelikli, çok-dilli yapay zekâ / LLM güvenliği — açık kaynak.**
+_Turkish-first, multilingual AI / LLM security — open source._
+
+[altaysec.com.tr](https://altaysec.com.tr) · [Hugging Face](https://huggingface.co/fevziegeyurtsevenler) · [@fevziegeyurtsevenler](https://github.com/fevziegeyurtsevenler)
+
+</div>
+
+---
+
+AltaySec, LLM ve ajan sistemlerinin güvenliğini — özellikle **Türkçe ve çok-dilli saldırı yüzeyini** — açık kaynak, ölçülebilir araçlarla ele alır. Araçların çoğu kurucunun hesabı [@fevziegeyurtsevenler](https://github.com/fevziegeyurtsevenler) altında geliştirilir. İlke: **abartısız iddia, doğrulanabilir bulgu, kredili prior art, OWASP LLM Top 10 / MITRE ATLAS eşlemesi.**
+
+### 🧰 Kütüphaneler & tarayıcılar
+- **[prompt-canon](https://github.com/fevziegeyurtsevenler/prompt-canon)** — _canonicalize before you guard_: invisible-unicode / homoglyph / locale casefold normalizer · `pip install prompt-canon`
+- **[casefold-fuzz](https://github.com/fevziegeyurtsevenler/casefold-fuzz)** — guardrail evasion variant generator (prompt-canon'un saldırgan ikizi)
+- **[prompt-lint](https://github.com/fevziegeyurtsevenler/prompt-lint)** — _semgrep for prompts_: SKILL.md / MCP config linter, SARIF · `pip install prompt-unicode-lint`
+- **[rag-inject-guard](https://github.com/fevziegeyurtsevenler/rag-inject-guard)** — RAG'de dolaylı prompt injection için runtime guard
+- **[mcp-poison-scan](https://github.com/fevziegeyurtsevenler/mcp-poison-scan)** — MCP tool-poisoning tarayıcı (CLI + SARIF)
+- **[judge-check](https://github.com/fevziegeyurtsevenler/judge-check)** — LLM-as-judge Türkçe'de güvenilir mi?
+- **[over-refusal-bench](https://github.com/fevziegeyurtsevenler/over-refusal-bench)** — aşırı-red için CI kapısı (çok-dilli)
+- **[ghost-text-reveal](https://github.com/fevziegeyurtsevenler/ghost-text-reveal)** — gizli Unicode karakter göstericisi (bookmarklet + npm)
+
+### 📊 Benchmark & referans
+- **[guardrail-arena](https://github.com/fevziegeyurtsevenler/guardrail-arena)** · **[PolyGuardBench](https://huggingface.co/datasets/fevziegeyurtsevenler/PolyGuardBench)** — çok-dilli guardrail benchmark'ları
+- **[redteam-coverage-matrix](https://github.com/fevziegeyurtsevenler/redteam-coverage-matrix)** · **[mcp-attack-matrix](https://github.com/fevziegeyurtsevenler/mcp-attack-matrix)** · **[llm-threat-crosswalk](https://github.com/fevziegeyurtsevenler/llm-threat-crosswalk)** · **[guardrail-picker](https://github.com/fevziegeyurtsevenler/guardrail-picker)**
+- **[pi-score](https://github.com/fevziegeyurtsevenler/pi-score)** — prompt-injection için CVSS-tarzı ciddiyet rubriği
+- **[ai-model-safetycard-schema](https://github.com/fevziegeyurtsevenler/ai-model-safetycard-schema)** — makine-okunur model güvenlik karnesi şeması
+
+### 🇹🇷 KVKK / mevzuat
+- **[kvkk-redteam](https://github.com/fevziegeyurtsevenler/kvkk-redteam)** · **[kvkk-ai-crosswalk](https://github.com/fevziegeyurtsevenler/kvkk-ai-crosswalk)** — _mühendislik kanıtı, hukuki uyum değil (avukat değiliz)._
+
+### 🎛️ Canlı demolar (Hugging Face Spaces)
+- **[unicode-threat-reveal](https://huggingface.co/spaces/fevziegeyurtsevenler/unicode-threat-reveal)** — metni yapıştır, gizli talimatı gör
+- **[guardarena-live](https://huggingface.co/spaces/fevziegeyurtsevenler/guardarena-live)** — kendi guard'ını yapıştır, iki eksende canlı skorlan
+
+---
+
+<div align="center">
+<sub>OWASP GenAI / AI Exchange katkıcısı · Apache-2.0 / CC-BY-4.0 · Katkı ve geri bildirime açığız.</sub>
+</div>
