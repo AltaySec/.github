@@ -16,6 +16,7 @@ AltaySec, LLM ve ajan sistemlerinin güvenliğini — özellikle **Türkçe ve �
 ### 📋 OWASP 2026 — Türkçe & makine-okunur _(yeni · 4 Ağu 2026)_
 - **[owasp-llm-top10-2026-tr](https://github.com/fevziegeyurtsevenler/owasp-llm-top10-2026-tr)** — OWASP LLM Top 10 2026 Türkçe + makine-okunur; 2025→2026 değişim haritası · [HF dataset](https://huggingface.co/datasets/fevziegeyurtsevenler/owasp-llm-top10-2026-tr)
 - **[owasp-agentic-top10-2026-tr](https://github.com/fevziegeyurtsevenler/owasp-agentic-top10-2026-tr)** — OWASP Agentic Top 10 (ASI01–ASI10) 2026 Türkçe, MITRE ATLAS eşlemeli · [HF dataset](https://huggingface.co/datasets/fevziegeyurtsevenler/owasp-agentic-top10-2026-tr)
+- **[llm-top10-2026-selfcheck](https://github.com/fevziegeyurtsevenler/llm-top10-2026-selfcheck)** — LLM01–LLM10 interaktif öz-değerlendirme · [canlı Space](https://huggingface.co/spaces/fevziegeyurtsevenler/llm-top10-2026-selfcheck)
 - **[agentic-top10-selfcheck](https://github.com/fevziegeyurtsevenler/agentic-top10-selfcheck)** — ASI01–ASI10 interaktif öz-değerlendirme · [canlı Space](https://huggingface.co/spaces/fevziegeyurtsevenler/agentic-top10-selfcheck)
 
   _İngilizce başlıklar resmî (OWASP GenAI Security Project); Türkçe gayriresmî topluluk çevirisi · CC BY-SA 4.0._
