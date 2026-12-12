@@ -36,8 +36,8 @@ AltaySec, büyük dil modellerini ve YZ ajanlarını kullanan kurumların bu sis
 | Çalışma | Kapsam |
 |---|---|
 | [AltayBench](https://github.com/fevziegeyurtsevenler/altaybench) | Guardrail ve AI firewall ürünlerini ölçmek için test seti |
-| [YZ Düzenleme Takvimi: Türkiye ve AB](https://github.com/fevziegeyurtsevenler/ai-regulation-calendar-tr-eu) | YZ düzenlemelerinin tarih, kurum ve madde düzeyinde, kaynak bağlantılı takvimi |
-| [YZ Güvenliği Kaynak Haritası](https://github.com/fevziegeyurtsevenler/ai-security-resource-map) | Açık YZ güvenliği veri setleri, araçları ve yayınlarının OWASP başlıklarına göre haritası |
+| [YZ Düzenleme Takvimi: Türkiye ve AB](https://github.com/AltaySec/ai-regulation-calendar-tr-eu) | YZ düzenlemelerinin tarih, kurum ve madde düzeyinde, kaynak bağlantılı takvimi |
+| [YZ Güvenliği Kaynak Haritası](https://github.com/AltaySec/ai-security-resource-map) | Açık YZ güvenliği veri setleri, araçları ve yayınlarının OWASP başlıklarına göre haritası |
 | [Türkçe LLM Prompt Injection Veri Seti](https://github.com/AltaySec/turkish-llm-injection) | 12 kategoride Türkçe saldırı örnekleri; uyarlanmış sürümü OWASP GenAI Data Security Initiative veri setinde |
 | [OWASP LLM Top 10 2026 Türkçe](https://github.com/fevziegeyurtsevenler/owasp-llm-top10-2026-tr) | OWASP LLM Top 10 2026'nın Türkçe çevirisi ve öz değerlendirme araçları |
 
