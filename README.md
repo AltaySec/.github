@@ -1,14 +1,5 @@
 <p align="center">
-  <a href="https://altaysec.com.tr/?utm_source=github&utm_medium=profile">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AltaySec/.github/main/assets/altaysec-logo-koyu.png">
-      <img src="https://raw.githubusercontent.com/AltaySec/.github/main/assets/altaysec-logo-acik.png" alt="AltaySec" width="420">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <b>Yapay zekâ sistemleri için güvenlik testi, çalışma zamanı koruması ve açık araştırma.</b>
+  <a href="https://altaysec.com.tr/?utm_source=github&utm_medium=profile"><img src="https://altaysec.com.tr/profil-banner.jpg" alt="AltaySec, yapay zekânın güvenlik katmanı" width="100%"></a>
 </p>
 
 <p align="center">
@@ -21,14 +12,15 @@
 
 ---
 
-AltaySec, büyük dil modellerini ve YZ ajanlarını kullanan kurumların bu sistemleri güvenle devreye almasına yardımcı olur. Test yöntemlerimiz Türkçe ve çok dilli saldırı senaryolarını merkeze alır; yöntem notlarımızı ve veri setlerimizi açık olarak yayımlarız.
+AltaySec, Türkiye merkezli bir yapay zekâ güvenliği girişimidir. Kurumların yapay zekâ asistanlarını ve ajanlarını saldırılara, çalışanların yapay zekâ araçlarına yapıştırdığı hassas veriyi sızıntıya karşı korur. Test yöntemlerimiz Türkçe ve çok dilli saldırı senaryolarını merkeze alır; yöntem notlarımızı ve veri setlerimizi açık olarak yayımlarız.
 
-### Hizmetler
+### Ürünler ve hizmetler
 
 | | |
 |---|---|
-| **LLM ve YZ ajanı güvenlik testi** | Prompt injection, veri sızıntısı ve yetki kötüye kullanımı senaryolarıyla uygulamaya özel test ve raporlama |
+| **LLM ve YZ ajanı sızma testi** | Prompt injection, veri sızıntısı ve yetki kötüye kullanımı senaryolarıyla uygulamaya özel test ve raporlama |
 | **Guardian** | Uygulama ile model arasında çalışan güvenlik geçidi: prompt injection tespiti, TCKN ve IBAN gibi kişisel verilerin maskelenmesi |
+| **Guardian Edge** | Çalışanların ChatGPT gibi araçlara yapıştırdığı T.C. kimlik, IBAN ve kart numarası gibi verileri gönderilmeden önce maskeler |
 | **Güvenli YZ kullanımı eğitimi** | Kurum ekipleri için YZ araçlarının güvenli kullanımı |
 
 ### Açık araştırma
@@ -45,4 +37,4 @@ Veri setlerimiz Hugging Face'te: [huggingface.co/AltaySec](https://huggingface.c
 
 ---
 
-<sub>AltaySec is an AI security company. We test LLM applications and AI agents, protect them at runtime with Guardian, and publish open research focused on Turkish and multilingual attacks. Contact: <a href="mailto:info@altaysec.com.tr">info@altaysec.com.tr</a></sub>
+<sub>AltaySec is an AI security startup from Türkiye. We test LLM applications and AI agents, protect them at runtime with Guardian, mask sensitive data employees paste into AI tools with Guardian Edge, and publish open research on Turkish and multilingual attacks. Contact: <a href="mailto:info@altaysec.com.tr">info@altaysec.com.tr</a></sub>
