@@ -22,7 +22,7 @@ AltaySec, Türkiye merkezli bir yapay zekâ güvenliği girişimidir. Kurumları
 ### Kütüphaneler & tarayıcılar
 - **[prompt-canon](https://github.com/fevziegeyurtsevenler/prompt-canon)** — _canonicalize before you guard_: invisible-unicode / homoglyph / locale casefold normalizer · `pip install prompt-canon`
 - **[casefold-fuzz](https://github.com/fevziegeyurtsevenler/casefold-fuzz)** — guardrail evasion variant generator (prompt-canon'un saldırgan ikizi)
-- **[prompt-lint](https://github.com/fevziegeyurtsevenler/prompt-lint)** — _semgrep for prompts_: SKILL.md / MCP config linter, SARIF · `pip install prompt-unicode-lint`
+- **[prompt-lint](https://github.com/fevziegeyurtsevenler/prompt-lint)** — _semgrep for prompts_: SKILL.md / MCP config linter, SARIF · `pip install git+https://github.com/fevziegeyurtsevenler/prompt-lint`
 - **[rag-inject-guard](https://github.com/fevziegeyurtsevenler/rag-inject-guard)** — RAG'de dolaylı prompt injection için runtime guard
 - **[mcp-poison-scan](https://github.com/fevziegeyurtsevenler/mcp-poison-scan)** — MCP tool-poisoning tarayıcı (CLI + SARIF)
 - **[judge-check](https://github.com/fevziegeyurtsevenler/judge-check)** — LLM-as-judge Türkçe'de güvenilir mi?
