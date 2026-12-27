@@ -4,46 +4,43 @@
 
 <p align="center">
   <a href="https://altaysec.com.tr/?utm_source=github&utm_medium=profile">Web</a> ·
-  <a href="https://github.com/AltaySec">GitHub</a> ·
+  <a href="https://altaysec.com.tr/arastirmalar/?utm_source=github&utm_medium=profile">Araştırmalar</a> ·
+  <a href="https://altaysec.com.tr/acik-kaynak/?utm_source=github&utm_medium=profile">Açık kaynak</a> ·
+  <a href="https://altaysec.com.tr/kanit/?utm_source=github&utm_medium=profile">Yayınlar ve kayıtlar</a> ·
   <a href="https://huggingface.co/AltaySec">Hugging Face</a> ·
   <a href="https://www.linkedin.com/company/altaysec/">LinkedIn</a>
 </p>
 
-AltaySec, Türkiye merkezli bir yapay zekâ güvenliği girişimidir. Kurumların yapay zekâ asistanlarını ve ajanlarını saldırılara, çalışanların yapay zekâ araçlarına yapıştırdığı hassas veriyi sızıntıya karşı korur. Aşağıdaki açık kaynak araçların çoğu kurucu ortağın hesabında: [@fevziegeyurtsevenler](https://github.com/fevziegeyurtsevenler).
+---
 
-### OWASP 2026 — Türkçe & makine-okunur
-- **[owasp-llm-top10-2026-tr](https://github.com/fevziegeyurtsevenler/owasp-llm-top10-2026-tr)** — OWASP LLM Top 10 2026 Türkçe + makine-okunur; 2025→2026 değişim haritası · [HF dataset](https://huggingface.co/datasets/fevziegeyurtsevenler/owasp-llm-top10-2026-tr)
-- **[owasp-agentic-top10-2026-tr](https://github.com/fevziegeyurtsevenler/owasp-agentic-top10-2026-tr)** — OWASP Agentic Top 10 (ASI01–ASI10) 2026 Türkçe, MITRE ATLAS eşlemeli · [HF dataset](https://huggingface.co/datasets/fevziegeyurtsevenler/owasp-agentic-top10-2026-tr)
-- **[llm-top10-2026-selfcheck](https://github.com/fevziegeyurtsevenler/llm-top10-2026-selfcheck)** — LLM01–LLM10 interaktif öz-değerlendirme · [canlı Space](https://huggingface.co/spaces/fevziegeyurtsevenler/llm-top10-2026-selfcheck)
-- **[agentic-top10-selfcheck](https://github.com/fevziegeyurtsevenler/agentic-top10-selfcheck)** — ASI01–ASI10 interaktif öz-değerlendirme · [canlı Space](https://huggingface.co/spaces/fevziegeyurtsevenler/agentic-top10-selfcheck)
+AltaySec, Türkiye merkezli bir yapay zekâ güvenliği girişimidir. Kurumların yapay zekâ asistanlarını ve ajanlarını saldırılara, çalışanların yapay zekâ araçlarına yapıştırdığı hassas veriyi sızıntıya karşı korur. Test yöntemlerimiz Türkçe ve çok dilli saldırı senaryolarını merkeze alır; yöntem notlarımızı ve veri setlerimizi açık olarak yayımlarız.
 
-  _İngilizce başlıklar resmî (OWASP GenAI Security Project); Türkçe gayriresmî topluluk çevirisi · CC BY-SA 4.0._
+### Ürünler ve hizmetler
 
-### Kütüphaneler & tarayıcılar
-- **[prompt-canon](https://github.com/fevziegeyurtsevenler/prompt-canon)** — _canonicalize before you guard_: invisible-unicode / homoglyph / locale casefold normalizer · `pip install prompt-canon`
-- **[casefold-fuzz](https://github.com/fevziegeyurtsevenler/casefold-fuzz)** — guardrail evasion variant generator (prompt-canon'un saldırgan ikizi)
-- **[prompt-lint](https://github.com/fevziegeyurtsevenler/prompt-lint)** — _semgrep for prompts_: SKILL.md / MCP config linter, SARIF · `pip install git+https://github.com/fevziegeyurtsevenler/prompt-lint`
-- **[rag-inject-guard](https://github.com/fevziegeyurtsevenler/rag-inject-guard)** — RAG'de dolaylı prompt injection için runtime guard
-- **[mcp-poison-scan](https://github.com/fevziegeyurtsevenler/mcp-poison-scan)** — MCP tool-poisoning tarayıcı (CLI + SARIF)
-- **[judge-check](https://github.com/fevziegeyurtsevenler/judge-check)** — LLM-as-judge Türkçe'de güvenilir mi?
-- **[over-refusal-bench](https://github.com/fevziegeyurtsevenler/over-refusal-bench)** — aşırı-red için CI kapısı (çok-dilli)
-- **[ghost-text-reveal](https://github.com/fevziegeyurtsevenler/ghost-text-reveal)** — gizli Unicode karakter göstericisi (bookmarklet + npm)
+| | |
+|---|---|
+| **LLM ve YZ ajanı sızma testi** | Prompt injection, veri sızıntısı ve yetki kötüye kullanımı senaryolarıyla uygulamaya özel test ve raporlama |
+| **Guardian** | Uygulama ile model arasında çalışan güvenlik geçidi: prompt injection tespiti, TCKN ve IBAN gibi kişisel verilerin maskelenmesi |
+| **Guardian Edge** | Çalışanların ChatGPT gibi araçlara yapıştırdığı T.C. kimlik, IBAN ve kart numarası gibi verileri gönderilmeden önce maskeler |
+| **Güvenli YZ kullanımı eğitimi** | Kurum ekipleri için YZ araçlarının güvenli kullanımı |
 
-### Benchmark & referans
-- **[guardrail-arena](https://github.com/fevziegeyurtsevenler/guardrail-arena)** · **[PolyGuardBench](https://huggingface.co/datasets/fevziegeyurtsevenler/PolyGuardBench)** — çok-dilli guardrail benchmark'ları
-- **[redteam-coverage-matrix](https://github.com/fevziegeyurtsevenler/redteam-coverage-matrix)** · **[mcp-attack-matrix](https://github.com/fevziegeyurtsevenler/mcp-attack-matrix)** · **[llm-threat-crosswalk](https://github.com/fevziegeyurtsevenler/llm-threat-crosswalk)** · **[guardrail-picker](https://github.com/fevziegeyurtsevenler/guardrail-picker)**
-- **[pi-score](https://github.com/fevziegeyurtsevenler/pi-score)** — prompt-injection için CVSS-tarzı ciddiyet rubriği
-- **[ai-model-safetycard-schema](https://github.com/fevziegeyurtsevenler/ai-model-safetycard-schema)** — makine-okunur model güvenlik karnesi şeması
+### Açık araştırma
 
-### KVKK / mevzuat
-- **[kvkk-redteam](https://github.com/fevziegeyurtsevenler/kvkk-redteam)** · **[kvkk-ai-crosswalk](https://github.com/fevziegeyurtsevenler/kvkk-ai-crosswalk)** — _mühendislik kanıtı, hukuki uyum değil (avukat değiliz)._
+| Çalışma | Kapsam |
+|---|---|
+| [AltayBench](https://github.com/fevziegeyurtsevenler/altaybench) | Koruma yazılımları saldırıyı durduruyor mu, 47 dilde ölçen test seti |
+| [AltayBench-LLM](https://github.com/fevziegeyurtsevenler/altaybench-llm) | Dil modelleri Türkçe saldırılara dayanıyor mu, 14.037 istekle ölçen test seti |
+| [YZ Düzenleme Takvimi: Türkiye ve AB](https://github.com/AltaySec/ai-regulation-calendar-tr-eu) | YZ düzenlemelerinin tarih, kurum ve madde düzeyinde, kaynak bağlantılı takvimi |
+| [YZ Güvenliği Kaynak Haritası](https://github.com/AltaySec/ai-security-resource-map) | Açık YZ güvenliği veri setleri, araçları ve yayınlarının OWASP başlıklarına göre haritası |
+| [Türkçe LLM Prompt Injection Veri Seti](https://github.com/AltaySec/turkish-llm-injection) | 12 kategoride Türkçe saldırı örnekleri; uyarlanmış sürümü OWASP GenAI Data Security Initiative veri setinde |
+| [Ajan saldırı çiftleri](https://huggingface.co/datasets/3nesdeniz/agentic-prompt-injection-boundary-pairs) | YZ ajanları için 600 eşleştirilmiş saldırı ve zararsız örnek |
+| [MCP araç zehirleme çiftleri](https://huggingface.co/datasets/fevziegeyurtsevenler/mcp-tool-poisoning) | Araç açıklamalarına gizlenen talimatları ölçen örnekler |
+| [OWASP LLM Top 10 2026 Türkçe](https://github.com/fevziegeyurtsevenler/owasp-llm-top10-2026-tr) | OWASP LLM Top 10 2026'nın Türkçe çevirisi ve öz değerlendirme araçları |
 
-### Canlı demolar (Hugging Face Spaces)
-- **[unicode-threat-reveal](https://huggingface.co/spaces/fevziegeyurtsevenler/unicode-threat-reveal)** — metni yapıştır, gizli talimatı gör
-- **[guardarena-live](https://huggingface.co/spaces/fevziegeyurtsevenler/guardarena-live)** — kendi guard'ını yapıştır, iki eksende canlı skorlan
+### Kurucular
+
+[Fevzi Ege Yurtsevenler](https://github.com/fevziegeyurtsevenler) ve [Enes Deniz](https://github.com/3nesdeniz). Açık kaynak çalışmalarımızın devamı bu iki hesapta.
 
 ---
 
-<div align="center">
-<sub>OWASP GenAI / AI Exchange katkıcısı · Apache-2.0 / CC-BY-4.0 · Katkı ve geri bildirime açığız.</sub>
-</div>
+<sub>AltaySec is an AI security startup from Türkiye. We test LLM applications and AI agents, protect them at runtime with Guardian, mask sensitive data employees paste into AI tools with Guardian Edge, and publish open research on Turkish and multilingual attacks. Contact: <a href="mailto:info@altaysec.com.tr">info@altaysec.com.tr</a></sub>
